@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+}
+
+header {
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.top-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+input {
+  width: 220px;
+  height: 45px;
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.result-container {
+  width: 90%;
+  margin: 30px auto;
+  display: flex;
+  gap: 30px;
+}
+
+.left {
+  flex: 2;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  min-height: 400px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  min-height: 110px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.box h3 {
+  margin-bottom: 15px;
+}
+
+#studentList p {
+  margin: 10px 0;
+  font-size: 18px;
+}

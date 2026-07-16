@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Result Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Student Result Dashboard</h1>
+      <p>Add students and manage their results using JavaScript.</p>
+    </header>
+
+    <section class="container">
+      <div class="top-box">
+        <input type="text" id="studentName" placeholder="Enter Student Name" />
+
+        <input type="number" id="studentMarks" placeholder="Enter Marks" />
+
+        <button onclick="add()">Add Student</button>
+
+        <button onclick="show()">Show Students</button>
+
+        <button onclick="total()">Total Students</button>
+
+        <button onclick="passed()">Passed Students</button>
+
+        <button onclick="failed()">Failed Students</button>
+
+        <button onclick="Remove()">Remove First</button>
+
+        <button onclick="reset()">Reset</button>
+      </div>
+    </section>
+
+    <section class="result-container">
+      <div class="left">
+        <h2>Student List</h2>
+
+        <div id="studentList"></div>
+      </div>
+
+      <div class="right">
+        <div class="box">
+          <h3>Total Students</h3>
+
+          <p id="totalStudents"></p>
+        </div>
+
+        <div class="box">
+          <h3>Passed Students</h3>
+
+          <p id="passedStudents"></p>
+        </div>
+
+        <div class="box">
+          <h3>Failed Students</h3>
+
+          <p id="failedStudents"></p>
+        </div>
+      </div>
+    </section>
+
+    <script src="index.js"></script>
+  </body>
+</html>
